@@ -1,0 +1,70 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #1d192c, #928dab);
+}
+
+.login-container {
+background: rgba(255, 255, 255, 0.1);
+backdrop-filter: blur(12px);
+padding: 40px;
+border-radius: 15px;
+text-align: center;
+color: #fff;
+width: 300px;
+box-shadow: 0 8px 25px rgba(0,0,0,0.6);
+}
+
+.login-container h1 {
+margin-bottom: 10px;
+font-size: 28px;
+color: #00ffcc;
+}
+
+.login-container p {
+margin-bottom: 20px;
+font-size: 16px;
+}
+
+.container {
+background: white;
+padding: 30px;
+border-radius: 15px;
+text-align: center;
+width: 320px;
+box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+h2 {
+margin-bottom: 20px;
+}
+
+input, select, button {
+padding: 12px;
+margin: 8px 0;
+width: 100%;
+border-radius: 8px;
+border: none;
+font-size: 14px;
+}
+
+button {
+background: linear-gradient(135deg, #ff416c, #ff4b2b);
+color: white;
+cursor: pointer;
+font-weight: bold;
+transition: 0.3s;
+}
+
+button:hover {
+transform: scale(1.05);
+}
+
+#mensaje {
+margin-top: 10px;
+color: #ffcccc;
+}
